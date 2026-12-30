@@ -1,0 +1,12 @@
+name: parking
+
+services:
+  parking:
+    build: .
+    container_name: parking
+    restart: unless-stopped
+    networks: [proxy]
+
+networks:
+  proxy:
+    external: true
